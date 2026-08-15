@@ -1,0 +1,372 @@
+{% extends "base.html" %}
+
+{% block title %}
+Dashboard | CloudDedup
+{% endblock %}
+
+{% block content %}
+
+<section class="dashboard-section">
+
+    <div class="container">
+
+        <!-- HEADER -->
+
+        <div class="dashboard-header">
+
+            <div>
+
+                <span class="small-label">
+                    CLOUD DATA DEDUPLICATION
+                </span>
+
+                <h1>
+                    Welcome, {{ current_user.username }}
+                </h1>
+
+                <p>
+                    Monitor your data quality and deduplication activity.
+                </p>
+
+            </div>
+
+            <a
+                href="{{ url_for('upload') }}"
+                class="btn btn-primary">
+
+                <i class="bi bi-cloud-upload me-2"></i>
+
+                Upload CSV
+
+            </a>
+
+        </div>
+
+
+        <!-- STAT CARDS -->
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-xl-3">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+
+                        <i class="bi bi-database-fill"></i>
+
+                    </div>
+
+                    <div>
+
+                        <span>Total Records</span>
+
+                        <h2>{{ total_records }}</h2>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-xl-3">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+
+                        <i class="bi bi-check-circle-fill"></i>
+
+                    </div>
+
+                    <div>
+
+                        <span>Unique Saved</span>
+
+                        <h2>{{ total_records }}</h2>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-xl-3">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon orange">
+
+                        <i class="bi bi-copy"></i>
+
+                    </div>
+
+                    <div>
+
+                        <span>Duplicates Prevented</span>
+
+                        <h2>{{ duplicate_prevented }}</h2>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-xl-3">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon purple">
+
+                        <i class="bi bi-file-earmark-arrow-up-fill"></i>
+
+                    </div>
+
+                    <div>
+
+                        <span>CSV Uploads</span>
+
+                        <h2>{{ total_uploads }}</h2>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- MAIN GRID -->
+
+        <div class="row g-4 mt-2">
+
+            <!-- RECENT RECORDS -->
+
+            <div class="col-lg-8">
+
+                <div class="content-card" id="recentRecordsCard">
+
+                    <div class="card-heading">
+
+                        <div>
+
+                            <h4>
+                                Recent Records
+                            </h4>
+
+                            <p>
+                                Latest verified unique records
+                            </p>
+
+                        </div>
+
+                        <a
+                            href="{{ url_for('records') }}"
+                            class="btn btn-sm btn-outline-light">
+
+                            View All
+
+                        </a>
+
+                    </div>
+
+                    {% if recent_records %}
+
+                    <div class="table-responsive">
+
+                        <table class="table dark-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>ID</th>
+                                    <th>Source</th>
+                                    <th>Hash</th>
+                                    <th>Date</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                {% for record in recent_records %}
+
+                                <tr>
+
+                                    <td>
+                                        #{{ record.id }}
+                                    </td>
+
+                                    <td>
+                                        {{ record.source_file }}
+                                    </td>
+
+                                    <td>
+
+                                        <span class="hash-text">
+
+                                            {{ record.record_hash[:18] }}...
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+                                        {{ record.created_at.strftime('%d %b %Y') }}
+                                    </td>
+
+                                </tr>
+
+                                {% endfor %}
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    {% else %}
+
+                    <div class="empty-state">
+
+                        <i class="bi bi-database-x"></i>
+
+                        <h5>No records yet</h5>
+
+                        <p>
+                            Upload a CSV file to start deduplicating data.
+                        </p>
+
+                        <a
+                            href="{{ url_for('upload') }}"
+                            class="btn btn-primary">
+
+                            Upload Data
+
+                        </a>
+
+                    </div>
+
+                    {% endif %}
+
+                </div>
+
+            </div>
+
+
+            <!-- SYSTEM STATUS -->
+
+            <div class="col-lg-4">
+
+                <div class="content-card h-100" id="systemStatusCard">
+
+                    <div class="card-heading">
+
+                        <div>
+
+                            <h4>
+                                System Status
+                            </h4>
+
+                            <p>
+                                Deduplication engine
+                            </p>
+
+                        </div>
+
+                        <span class="status-dot">
+                            Online
+                        </span>
+
+                    </div>
+
+                    <div class="status-item">
+
+                        <i class="bi bi-shield-check"></i>
+
+                        <div>
+
+                            <strong>
+                                Validation
+                            </strong>
+
+                            <small>
+                                Active
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                    <div class="status-item">
+
+                        <i class="bi bi-fingerprint"></i>
+
+                        <div>
+
+                            <strong>
+                                Hash Detection
+                            </strong>
+
+                            <small>
+                                SHA-256 enabled
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                    <div class="status-item">
+
+                        <i class="bi bi-database-check"></i>
+
+                        <div>
+
+                            <strong>
+                                Database
+                            </strong>
+
+                            <small>
+                                SQLite connected
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                    <div class="status-item">
+
+                        <i class="bi bi-recycle"></i>
+
+                        <div>
+
+                            <strong>
+                                Duplicate Prevention
+                            </strong>
+
+                            <small>
+                                Active
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

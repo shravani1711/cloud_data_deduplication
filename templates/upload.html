@@ -1,0 +1,172 @@
+{% extends "base.html" %}
+
+{% block title %}
+Upload Data | CloudDedup
+{% endblock %}
+
+{% block content %}
+
+<section class="dashboard-section">
+
+    <div class="container">
+
+        <div class="page-heading">
+
+            <span class="small-label">
+                DATA INGESTION
+            </span>
+
+            <h1>
+                Upload Data
+            </h1>
+
+            <p>
+                Upload a CSV file and CloudDedup will automatically
+                validate and remove duplicate records.
+            </p>
+
+        </div>
+
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <div class="upload-card">
+
+                    <div class="upload-icon">
+
+                        <i class="bi bi-cloud-arrow-up-fill"></i>
+
+                    </div>
+
+                    <h3>
+                        Upload CSV File
+                    </h3>
+
+                    <p>
+                        Select a CSV file containing your data records.
+                    </p>
+
+                    <form
+                        method="POST"
+                        enctype="multipart/form-data">
+
+                        <div
+                            class="drop-zone"
+                            id="dropZone">
+
+                            <i class="bi bi-file-earmark-spreadsheet"></i>
+
+                            <h5>
+                                Drop your CSV file here
+                            </h5>
+
+                            <p>
+                                or click to browse
+                            </p>
+
+                            <input
+                                type="file"
+                                name="file"
+                                id="fileInput"
+                                accept=".csv"
+                                required>
+
+                            <span
+                                id="fileName"
+                                class="file-name">
+                            </span>
+
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary w-100 py-3 mt-4">
+
+                            <i class="bi bi-shield-check me-2"></i>
+
+                            Validate & Deduplicate
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <!-- PROCESS INFORMATION -->
+
+                <div class="row g-3 mt-3">
+
+                    <div class="col-md-4">
+
+                        <div class="process-card">
+
+                            <span>01</span>
+
+                            <i class="bi bi-file-check"></i>
+
+                            <h5>
+                                Validate
+                            </h5>
+
+                            <p>
+                                Check uploaded records.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <div class="process-card">
+
+                            <span>02</span>
+
+                            <i class="bi bi-fingerprint"></i>
+
+                            <h5>
+                                Compare
+                            </h5>
+
+                            <p>
+                                Generate SHA-256 hashes.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <div class="process-card">
+
+                            <span>03</span>
+
+                            <i class="bi bi-database-check"></i>
+
+                            <h5>
+                                Store
+                            </h5>
+
+                            <p>
+                                Save unique records only.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

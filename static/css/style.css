@@ -1,0 +1,2438 @@
+/* =====================================================
+   GLOBAL
+===================================================== */
+
+:root {
+
+    --bg-main: #07111f;
+    --bg-secondary: #0b1729;
+    --card: rgba(17, 31, 52, 0.88);
+
+    --primary: #2563eb;
+    --primary-light: #3b82f6;
+
+    --text: #f8fafc;
+    --muted: #94a3b8;
+
+    --border: rgba(148, 163, 184, 0.15);
+
+}
+
+* {
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    margin: 0;
+
+    font-family:
+        Inter,
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(37, 99, 235, 0.15),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            rgba(59, 130, 246, 0.10),
+            transparent 30%
+        ),
+        var(--bg-main);
+
+    color: var(--text);
+
+    min-height: 100vh;
+
+}
+
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.glass-navbar {
+
+    background:
+        rgba(5, 15, 28, 0.85);
+
+    backdrop-filter:
+        blur(15px);
+
+    border-bottom:
+        1px solid var(--border);
+
+}
+
+.navbar-brand {
+
+    font-size: 1.4rem;
+
+}
+
+.navbar-brand span {
+
+    color:
+        #60a5fa;
+
+}
+
+.nav-link {
+
+    color:
+        #cbd5e1 !important;
+
+    transition: 0.3s;
+
+}
+
+.nav-link:hover {
+
+    color:
+        #60a5fa !important;
+
+}
+
+
+/* =====================================================
+   FLASH
+===================================================== */
+
+.flash-container {
+
+    position: relative;
+
+    z-index: 100;
+
+    margin-top: 90px;
+
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero-section {
+
+    background:
+        radial-gradient(
+            circle at 80% 30%,
+            rgba(37, 99, 235, 0.22),
+            transparent 30%
+        );
+
+}
+
+.hero-badge {
+
+    display: inline-block;
+
+    padding: 8px 15px;
+
+    border-radius: 50px;
+
+    background:
+        rgba(37, 99, 235, 0.12);
+
+    border:
+        1px solid rgba(59, 130, 246, 0.25);
+
+    color:
+        #60a5fa;
+
+    margin-bottom: 20px;
+
+}
+
+.hero-title {
+
+    font-size:
+        clamp(3rem, 7vw, 5.5rem);
+
+    font-weight:
+        800;
+
+    line-height:
+        1.05;
+
+}
+
+.hero-title span {
+
+    display: block;
+
+    color:
+        #3b82f6;
+
+}
+
+.hero-text {
+
+    color:
+        var(--muted);
+
+    font-size:
+        1.15rem;
+
+    line-height:
+        1.8;
+
+    max-width:
+        650px;
+
+}
+
+.hero-dashboard-card {
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(30, 64, 175, 0.25),
+            rgba(15, 23, 42, 0.95)
+        );
+
+    border:
+        1px solid rgba(96, 165, 250, 0.2);
+
+    border-radius:
+        25px;
+
+    padding:
+        30px;
+
+    box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.35);
+
+}
+
+.icon-box {
+
+    width: 55px;
+
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background:
+        rgba(59, 130, 246, 0.15);
+
+    color:
+        #60a5fa;
+
+    font-size:
+        1.5rem;
+
+}
+
+.mini-stat {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 17px;
+
+    margin-top: 15px;
+
+    border-radius: 15px;
+
+    background:
+        rgba(255, 255, 255, 0.035);
+
+}
+
+.mini-stat span {
+
+    display: block;
+
+    color:
+        var(--muted);
+
+    font-size:
+        0.85rem;
+
+}
+
+.mini-stat strong {
+
+    display: block;
+
+    margin-top: 3px;
+
+}
+
+.mini-stat > i {
+
+    color:
+        #60a5fa;
+
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.btn-primary {
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #3b82f6
+        );
+
+    border: none;
+
+    box-shadow:
+        0 10px 25px rgba(37, 99, 235, 0.25);
+
+}
+
+.btn-primary:hover {
+
+    transform:
+        translateY(-2px);
+
+    background:
+        linear-gradient(
+            135deg,
+            #1d4ed8,
+            #2563eb
+        );
+
+}
+
+
+/* =====================================================
+   ABOUT
+===================================================== */
+
+.about-section {
+
+    background:
+        rgba(255, 255, 255, 0.015);
+
+}
+
+.section-heading span {
+
+    color:
+        #60a5fa;
+
+    font-size:
+        0.8rem;
+
+    letter-spacing:
+        2px;
+
+}
+
+.section-heading h2 {
+
+    font-size:
+        2.5rem;
+
+    font-weight:
+        750;
+
+    margin-top:
+        10px;
+
+}
+
+.section-heading p {
+
+    color:
+        var(--muted);
+
+}
+
+.feature-card {
+
+    height: 100%;
+
+    padding:
+        30px;
+
+    background:
+        var(--card);
+
+    border:
+        1px solid var(--border);
+
+    border-radius:
+        20px;
+
+    transition:
+        0.3s;
+
+}
+
+.feature-card:hover {
+
+    transform:
+        translateY(-6px);
+
+    border-color:
+        rgba(59, 130, 246, 0.4);
+
+}
+
+.feature-card > i {
+
+    display: inline-flex;
+
+    width: 55px;
+
+    height: 55px;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background:
+        rgba(37, 99, 235, 0.15);
+
+    color:
+        #60a5fa;
+
+    font-size:
+        1.5rem;
+
+    margin-bottom:
+        20px;
+
+}
+
+.feature-card p {
+
+    color:
+        var(--muted);
+
+}
+
+
+/* =====================================================
+   AUTH
+===================================================== */
+
+.auth-section {
+
+    min-height:
+        calc(100vh - 80px);
+
+    padding:
+        120px 0 60px;
+
+}
+
+.auth-card {
+
+    background:
+        rgba(15, 28, 48, 0.92);
+
+    border:
+        1px solid var(--border);
+
+    border-radius:
+        25px;
+
+    padding:
+        40px;
+
+    box-shadow:
+        0 30px 70px rgba(0, 0, 0, 0.3);
+
+}
+
+.auth-card h2 {
+
+    font-weight:
+        750;
+
+}
+
+.auth-icon {
+
+    width:
+        65px;
+
+    height:
+        65px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        18px;
+
+    background:
+        rgba(37, 99, 235, 0.15);
+
+    color:
+        #60a5fa;
+
+    font-size:
+        1.7rem;
+
+    margin-bottom:
+        20px;
+
+}
+
+.form-label {
+
+    color:
+        #cbd5e1;
+
+}
+
+.form-control {
+
+    background:
+        rgba(255, 255, 255, 0.04);
+
+    border:
+        1px solid var(--border);
+
+    color:
+        white;
+
+    padding:
+        12px 15px;
+
+}
+
+.form-control:focus {
+
+    background:
+        rgba(255, 255, 255, 0.06);
+
+    color:
+        white;
+
+    border-color:
+        #3b82f6;
+
+    box-shadow:
+        0 0 0 0.2rem rgba(59, 130, 246, 0.12);
+
+}
+
+.form-control::placeholder {
+
+    color:
+        #64748b;
+
+}
+
+.input-group-text {
+
+    background:
+        rgba(255, 255, 255, 0.04);
+
+    color:
+        #60a5fa;
+
+    border:
+        1px solid var(--border);
+
+}
+
+.password-toggle {
+
+    color:
+        #94a3b8;
+
+    border:
+        1px solid var(--border);
+
+    background:
+        rgba(255, 255, 255, 0.04);
+
+}
+
+.auth-footer {
+
+    text-align:
+        center;
+
+    margin-top:
+        25px;
+
+    color:
+        var(--muted);
+
+}
+
+.auth-footer a {
+
+    color:
+        #60a5fa;
+
+    text-decoration:
+        none;
+
+}
+
+
+/* =====================================================
+   DASHBOARD
+===================================================== */
+
+.dashboard-section {
+
+    padding:
+        120px 0 70px;
+
+    min-height:
+        calc(100vh - 80px);
+
+}
+
+.dashboard-header {
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+    gap:
+        20px;
+
+    margin-bottom:
+        35px;
+
+}
+
+.dashboard-header h1,
+.page-heading h1 {
+
+    font-weight:
+        800;
+
+}
+
+.dashboard-header p,
+.page-heading p {
+
+    color:
+        var(--muted);
+
+}
+
+.small-label {
+
+    color:
+        #60a5fa;
+
+    font-size:
+        0.75rem;
+
+    letter-spacing:
+        2px;
+
+    font-weight:
+        700;
+
+}
+
+
+/* =====================================================
+   STAT CARDS
+===================================================== */
+
+.stat-card {
+
+    background:
+        var(--card);
+
+    border:
+        1px solid var(--border);
+
+    border-radius:
+        20px;
+
+    padding:
+        22px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        18px;
+
+    transition:
+        0.3s;
+
+}
+
+.stat-card:hover {
+
+    transform:
+        translateY(-4px);
+
+    border-color:
+        rgba(59, 130, 246, 0.35);
+
+}
+
+.stat-card span {
+
+    color:
+        var(--muted);
+
+    font-size:
+        0.85rem;
+
+}
+
+.stat-card h2 {
+
+    margin:
+        5px 0 0;
+
+    font-weight:
+        800;
+
+}
+
+.stat-icon {
+
+    width:
+        55px;
+
+    height:
+        55px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        16px;
+
+    font-size:
+        1.4rem;
+
+}
+
+.stat-icon.blue {
+
+    background:
+        rgba(37, 99, 235, 0.15);
+
+    color:
+        #60a5fa;
+
+}
+
+.stat-icon.green {
+
+    background:
+        rgba(34, 197, 94, 0.12);
+
+    color:
+        #4ade80;
+
+}
+
+.stat-icon.orange {
+
+    background:
+        rgba(249, 115, 22, 0.12);
+
+    color:
+        #fb923c;
+
+}
+
+.stat-icon.purple {
+
+    background:
+        rgba(168, 85, 247, 0.12);
+
+    color:
+        #c084fc;
+
+}
+
+
+/* =====================================================
+   CONTENT CARD
+===================================================== */
+
+.content-card {
+
+    background:
+        var(--card);
+
+    border:
+        1px solid var(--border);
+
+    border-radius:
+        20px;
+
+    padding:
+        25px;
+
+}
+
+.card-heading {
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+    margin-bottom:
+        20px;
+
+}
+
+.card-heading h4 {
+
+    margin:
+        0;
+
+}
+
+.card-heading p {
+
+    color:
+        var(--muted);
+
+    margin:
+        5px 0 0;
+
+    font-size:
+        0.85rem;
+
+}
+
+
+/* =====================================================
+   TABLE
+===================================================== */
+
+.dark-table {
+
+    color:
+        #cbd5e1;
+
+    margin:
+        0;
+
+}
+
+.dark-table th {
+
+    color:
+        #94a3b8;
+
+    font-size:
+        0.75rem;
+
+    text-transform:
+        uppercase;
+
+    letter-spacing:
+        0.5px;
+
+    border-color:
+        var(--border);
+
+}
+
+.dark-table td {
+
+    border-color:
+        var(--border);
+
+    vertical-align:
+        middle;
+
+}
+
+.hash-text {
+
+    color:
+        #60a5fa;
+
+    font-family:
+        monospace;
+
+    font-size:
+        0.8rem;
+
+}
+
+
+/* =====================================================
+   STATUS
+===================================================== */
+
+.status-dot {
+
+    color:
+        #4ade80;
+
+    font-size:
+        0.8rem;
+
+}
+
+.status-dot::before {
+
+    content:
+        "";
+
+    display:
+        inline-block;
+
+    width:
+        8px;
+
+    height:
+        8px;
+
+    border-radius:
+        50%;
+
+    background:
+        #4ade80;
+
+    margin-right:
+        5px;
+
+}
+
+.status-item {
+
+    display:
+        flex;
+
+    gap:
+        15px;
+
+    align-items:
+        center;
+
+    padding:
+        15px 0;
+
+    border-bottom:
+        1px solid var(--border);
+
+}
+
+.status-item:last-child {
+
+    border-bottom:
+        none;
+
+}
+
+.status-item > i {
+
+    color:
+        #60a5fa;
+
+    font-size:
+        1.3rem;
+
+}
+
+.status-item strong {
+
+    display:
+        block;
+
+}
+
+.status-item small {
+
+    color:
+        var(--muted);
+
+}
+
+
+/* =====================================================
+   UPLOAD
+===================================================== */
+
+.upload-card {
+
+    background:
+        var(--card);
+
+    border:
+        1px solid var(--border);
+
+    border-radius:
+        25px;
+
+    padding:
+        45px;
+
+    text-align:
+        center;
+
+}
+
+.upload-icon {
+
+    width:
+        75px;
+
+    height:
+        75px;
+
+    margin:
+        0 auto 20px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        22px;
+
+    background:
+        rgba(37, 99, 235, 0.15);
+
+    color:
+        #60a5fa;
+
+    font-size:
+        2rem;
+
+}
+
+.upload-card p {
+
+    color:
+        var(--muted);
+
+}
+
+.drop-zone {
+
+    position:
+        relative;
+
+    border:
+        2px dashed rgba(96, 165, 250, 0.3);
+
+    border-radius:
+        20px;
+
+    padding:
+        50px 20px;
+
+    margin-top:
+        25px;
+
+    cursor:
+        pointer;
+
+    transition:
+        0.3s;
+
+}
+
+.drop-zone:hover,
+.drop-zone.dragover {
+
+    border-color:
+        #3b82f6;
+
+    background:
+        rgba(37, 99, 235, 0.05);
+
+}
+
+.drop-zone > i {
+
+    font-size:
+        2.5rem;
+
+    color:
+        #60a5fa;
+
+}
+
+.drop-zone p {
+
+    margin:
+        5px 0;
+
+}
+
+.drop-zone input {
+
+    position:
+        absolute;
+
+    inset:
+        0;
+
+    opacity:
+        0;
+
+    cursor:
+        pointer;
+
+}
+
+.file-name {
+
+    display:
+        block;
+
+    margin-top:
+        15px;
+
+    color:
+        #4ade80;
+
+}
+
+
+/* =====================================================
+   PROCESS CARDS
+===================================================== */
+
+.process-card {
+
+    background:
+        var(--card);
+
+    border:
+        1px solid var(--border);
+
+    border-radius:
+        18px;
+
+    padding:
+        22px;
+
+}
+
+.process-card span {
+
+    color:
+        #60a5fa;
+
+    font-size:
+        0.75rem;
+
+}
+
+.process-card i {
+
+    display:
+        block;
+
+    margin:
+        15px 0;
+
+    font-size:
+        1.5rem;
+
+    color:
+        #60a5fa;
+
+}
+
+.process-card h5 {
+
+    margin:
+        0;
+
+}
+
+.process-card p {
+
+    color:
+        var(--muted);
+
+    font-size:
+        0.85rem;
+
+}
+
+
+/* =====================================================
+   RECORDS
+===================================================== */
+
+.record-preview {
+
+    max-width:
+        300px;
+
+}
+
+.record-preview span {
+
+    display:
+        block;
+
+    font-size:
+        0.8rem;
+
+    color:
+        #cbd5e1;
+
+}
+
+
+/* =====================================================
+   EMPTY STATE
+===================================================== */
+
+.empty-state {
+
+    text-align:
+        center;
+
+    padding:
+        60px 20px;
+
+}
+
+.empty-state > i {
+
+    font-size:
+        3rem;
+
+    color:
+        #334155;
+
+}
+
+.empty-state p {
+
+    color:
+        var(--muted);
+
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer {
+
+    padding:
+        30px 0;
+
+    border-top:
+        1px solid var(--border);
+
+    color:
+        var(--muted);
+
+}
+
+.footer small {
+
+    color:
+        #475569;
+
+}
+
+
+/* =====================================================
+   AUTH VIEWPORT LOCK
+   Keeps Login/Register cards centered in the visible browser
+   area and prevents unwanted vertical page scrolling.
+===================================================== */
+
+body.auth-page {
+    overflow: hidden;
+}
+
+body.auth-page main {
+    height: calc(100vh - 72px);
+    overflow: hidden;
+}
+
+.auth-page .flash-container:empty {
+    display: none;
+}
+
+.auth-page .auth-section {
+    height: calc(100vh - 72px);
+    min-height: 0;
+    padding: 18px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.auth-page .auth-section > .container {
+    width: 100%;
+}
+
+.auth-page .auth-card {
+    max-height: calc(100vh - 108px);
+    overflow: hidden;
+}
+
+@media (max-height: 760px) {
+    .auth-page .auth-section {
+        padding: 10px 0;
+    }
+
+    .auth-page .auth-card {
+        padding: 24px 30px;
+        max-height: calc(100vh - 92px);
+    }
+
+    .auth-page .auth-icon {
+        width: 52px;
+        height: 52px;
+        margin-bottom: 12px;
+    }
+
+    .auth-page .auth-card form {
+        margin-top: 14px !important;
+    }
+
+    .auth-page .auth-footer {
+        margin-top: 16px;
+    }
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .hero-title {
+
+        font-size:
+            3rem;
+
+    }
+
+    .dashboard-header {
+
+        flex-direction:
+            column;
+
+        align-items:
+            flex-start;
+
+    }
+
+    .upload-card {
+
+        padding:
+            25px;
+
+    }
+
+    .auth-card {
+
+        padding:
+            25px;
+
+    }
+
+}
+
+/* =====================================================
+   APP PAGE VIEWPORT LOCK
+   Dashboard / Upload / Records stay inside the visible
+   browser area without unwanted page up/down scrolling.
+===================================================== */
+
+body.app-page {
+    overflow: hidden;
+}
+
+body.app-page main {
+    height: calc(100vh - 72px);
+    overflow: hidden;
+}
+
+body.app-page .dashboard-section {
+    height: calc(100vh - 72px);
+    min-height: 0;
+    padding: 82px 0 18px;
+    overflow: hidden;
+}
+
+body.app-page .dashboard-header {
+    margin-bottom: 20px;
+}
+
+body.app-page .dashboard-header h1 {
+    margin-top: 6px;
+    margin-bottom: 4px;
+}
+
+body.app-page .dashboard-header p {
+    margin-bottom: 0;
+}
+
+/* Dashboard lower cards fit in the viewport. */
+body.app-page .dashboard-section .row.g-4.mt-2 {
+    height: calc(100% - 194px);
+    min-height: 0;
+}
+
+body.app-page .dashboard-section .row.g-4.mt-2 > [class*="col-"] {
+    min-height: 0;
+}
+
+body.app-page .dashboard-section .row.g-4.mt-2 .content-card {
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+}
+
+body.app-page .dashboard-section .empty-state {
+    padding: 35px 20px;
+}
+
+body.app-page .dashboard-section .status-item {
+    padding: 11px 0;
+}
+
+/* Upload page: compact the large empty spacing while keeping the design. */
+body.app-page .page-heading h1 {
+    margin-top: 6px;
+    margin-bottom: 4px;
+}
+
+body.app-page .page-heading p {
+    margin-bottom: 14px;
+}
+
+body.app-page .upload-card {
+    padding: 24px 32px;
+}
+
+body.app-page .upload-icon {
+    width: 58px;
+    height: 58px;
+    margin-bottom: 10px;
+}
+
+body.app-page .drop-zone {
+    padding: 28px 20px;
+    margin-top: 15px;
+}
+
+body.app-page .process-card {
+    padding: 15px 18px;
+}
+
+body.app-page .process-card p {
+    margin-bottom: 0;
+}
+
+/* Records page: table scrolls inside its card instead of the whole page. */
+body.app-page .records-page-card,
+body.app-page .content-card:has(.dark-table) {
+    max-height: calc(100vh - 190px);
+    overflow: auto;
+}
+
+/* The application pages do not need the footer to create extra page height. */
+body.app-page .footer {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    body.app-page {
+        overflow-y: auto;
+    }
+
+    body.app-page main {
+        height: auto;
+        min-height: calc(100vh - 72px);
+        overflow: visible;
+    }
+
+    body.app-page .dashboard-section {
+        height: auto;
+        min-height: calc(100vh - 72px);
+        padding: 88px 0 25px;
+        overflow: visible;
+    }
+
+    body.app-page .dashboard-section .row.g-4.mt-2 {
+        height: auto;
+    }
+}
+
+/* =====================================================
+   FINAL VIEWPORT / NO-PAGE-SCROLL LAYOUT
+   Keeps dashboard, upload and records visible without
+   the large top gap or whole-page up/down movement.
+===================================================== */
+
+@media (min-width: 992px) {
+
+    html,
+    body {
+        height: 100%;
+    }
+
+    body.app-page {
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    body.app-page main {
+        height: calc(100vh - 70px);
+        overflow: hidden;
+    }
+
+    body.app-page .dashboard-section {
+        height: 100%;
+        min-height: 0;
+        padding: 24px 0 16px;
+        overflow: hidden;
+    }
+
+    body.app-page .dashboard-section > .container {
+        height: 100%;
+    }
+
+    body.app-page .page-heading {
+        margin-bottom: 16px;
+    }
+
+    body.app-page .page-heading h1 {
+        margin: 4px 0 2px;
+        font-size: 2.25rem;
+        line-height: 1.1;
+    }
+
+    body.app-page .page-heading p {
+        margin-bottom: 0;
+    }
+
+    /* Dashboard */
+    body.app-page .dashboard-header {
+        margin-bottom: 18px;
+    }
+
+    body.app-page .dashboard-header h1 {
+        margin: 4px 0 2px;
+        font-size: 2.45rem;
+        line-height: 1.08;
+    }
+
+    body.app-page .dashboard-header p {
+        margin-bottom: 0;
+    }
+
+    body.app-page .stat-card {
+        min-height: 92px;
+        padding: 16px 18px;
+    }
+
+    body.app-page .stat-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    body.app-page .row.mt-2 {
+        height: calc(100% - 150px);
+        min-height: 300px;
+    }
+
+    body.app-page .row.mt-2 > [class*="col-"] {
+        height: 100%;
+    }
+
+    body.app-page .content-card {
+        height: 100%;
+        overflow: hidden;
+    }
+
+    body.app-page .table-responsive {
+        max-height: calc(100% - 70px);
+        overflow: auto;
+    }
+
+    /* Upload page */
+    body.app-page .upload-card {
+        padding: 24px;
+    }
+
+    body.app-page .upload-icon {
+        width: 56px;
+        height: 56px;
+        margin-bottom: 12px;
+    }
+
+    body.app-page .upload-card h3 {
+        margin-bottom: 4px;
+    }
+
+    body.app-page .upload-card > p {
+        margin-bottom: 14px;
+    }
+
+    body.app-page .drop-zone {
+        min-height: 155px;
+        padding: 22px;
+    }
+
+    body.app-page .drop-zone > i {
+        font-size: 2.2rem;
+    }
+
+    body.app-page .drop-zone h5 {
+        margin: 8px 0 4px;
+    }
+
+    body.app-page .drop-zone p {
+        margin-bottom: 0;
+    }
+
+    body.app-page .upload-card .btn {
+        margin-top: 14px !important;
+        padding-top: 10px !important;
+        padding-bottom: 10px !important;
+    }
+
+    body.app-page .process-card {
+        padding: 12px 14px;
+    }
+
+    body.app-page .process-card p {
+        margin-bottom: 0;
+    }
+
+    /* Records page */
+    body.app-page .content-card:has(.dark-table) {
+        overflow: hidden;
+    }
+
+    body.app-page .content-card .dark-table {
+        margin-bottom: 0;
+    }
+
+    /* Remove the footer from the fixed application workspace. */
+    body.app-page .footer {
+        display: none;
+    }
+}
+
+/* Auth pages: compact, centered cards without unnecessary top gap. */
+@media (min-width: 768px) {
+    body.auth-page {
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    body.auth-page main {
+        height: calc(100vh - 70px);
+        overflow: hidden;
+    }
+
+    body.auth-page .auth-section {
+        min-height: 0;
+        height: 100%;
+        padding: 24px 0 16px;
+        display: flex;
+        align-items: center;
+    }
+
+    body.auth-page .auth-section > .container,
+    body.auth-page .auth-section .row {
+        width: 100%;
+    }
+
+    body.auth-page .auth-card {
+        padding: 28px 32px;
+        max-height: calc(100vh - 115px);
+        overflow: hidden;
+    }
+
+    body.auth-page .auth-icon {
+        width: 54px;
+        height: 54px;
+        margin-bottom: 12px;
+    }
+
+    body.auth-page .auth-card h2 {
+        margin-bottom: 4px;
+    }
+
+    body.auth-page .auth-card form {
+        margin-top: 16px !important;
+    }
+
+    body.auth-page .auth-footer {
+        margin-top: 14px;
+    }
+
+    body.auth-page .mb-4 {
+        margin-bottom: 14px !important;
+    }
+}
+
+
+/* Registration password fields: keep the lock and eye icons visibly inside the field. */
+.password-field {
+    position: relative;
+    width: 100%;
+}
+
+.password-field .password-input {
+    padding-left: 46px;
+    padding-right: 48px;
+}
+
+.password-field .password-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    color: #60a5fa;
+    font-size: 1rem;
+    pointer-events: none;
+}
+
+.password-field .password-toggle {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 4;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    background: transparent;
+    color: #94a3b8;
+    border-radius: 8px;
+}
+
+.password-field .password-toggle:hover,
+.password-field .password-toggle:focus {
+    color: #60a5fa;
+    background: rgba(96, 165, 250, 0.10);
+}
+
+.password-field .password-toggle i {
+    font-size: 1.05rem;
+    pointer-events: none;
+}
+
+/* Password controls are consistent on login and registration. */
+.password-toggle i {
+    pointer-events: none;
+}
+
+@media (max-width: 991.98px) {
+    body.app-page .dashboard-section,
+    body.auth-page .auth-section {
+        padding-top: 90px;
+    }
+}
+
+/* =====================================================
+   VIEWPORT POLISH OVERRIDE
+===================================================== */
+
+@media (min-width: 992px) {
+    body.app-page main {
+        height: 100vh;
+        padding-top: 70px;
+        overflow: hidden;
+    }
+
+    body.app-page .dashboard-section {
+        height: calc(100vh - 70px);
+        min-height: 0;
+        padding: 18px 0 12px;
+        overflow: hidden;
+    }
+
+    body.app-page .dashboard-section > .container {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+    }
+
+    /* Dashboard: header + stats + flexible lower cards. */
+    body.app-page .dashboard-header {
+        flex: 0 0 auto;
+        margin-bottom: 14px;
+    }
+
+    body.app-page .dashboard-header h1 {
+        font-size: 2.25rem;
+        margin: 2px 0 1px;
+    }
+
+    body.app-page .dashboard-header p {
+        margin-bottom: 0;
+    }
+
+    body.app-page .dashboard-section > .container > .row.g-4:not(.mt-2) {
+        flex: 0 0 auto;
+        --bs-gutter-y: 12px;
+    }
+
+    body.app-page .stat-card {
+        min-height: 86px;
+        padding: 14px 16px;
+    }
+
+    body.app-page .stat-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    body.app-page .dashboard-section > .container > .row.g-4.mt-2 {
+        flex: 1 1 auto;
+        height: auto;
+        min-height: 0;
+        margin-top: 12px !important;
+        --bs-gutter-y: 12px;
+    }
+
+    body.app-page .dashboard-section > .container > .row.g-4.mt-2 > [class*="col-"] {
+        height: 100%;
+        min-height: 0;
+    }
+
+    body.app-page .dashboard-section > .container > .row.g-4.mt-2 .content-card {
+        height: 100%;
+        min-height: 0;
+    }
+
+    /* Upload: keep the complete upload form and process steps visible. */
+    body.app-page .dashboard-section > .container:has(.upload-card) > .row.justify-content-center {
+        flex: 1 1 auto;
+        min-height: 0;
+    }
+
+    body.app-page .upload-card {
+        padding: 20px 24px;
+    }
+
+    body.app-page .upload-icon {
+        width: 52px;
+        height: 52px;
+        margin-bottom: 8px;
+    }
+
+    body.app-page .upload-card h3 {
+        margin: 0 0 3px;
+    }
+
+    body.app-page .upload-card > p {
+        margin-bottom: 10px;
+    }
+
+    body.app-page .drop-zone {
+        min-height: 135px;
+        padding: 16px;
+    }
+
+    body.app-page .drop-zone > i {
+        font-size: 2rem;
+    }
+
+    body.app-page .drop-zone h5 {
+        margin: 6px 0 2px;
+    }
+
+    body.app-page .drop-zone p {
+        margin-bottom: 0;
+    }
+
+    body.app-page .upload-card .btn {
+        margin-top: 10px !important;
+        padding-top: 9px !important;
+        padding-bottom: 9px !important;
+    }
+
+    body.app-page .process-card {
+        padding: 10px 12px;
+    }
+
+    /* Records: card fills the remaining viewport and table scrolls internally. */
+    body.app-page .dashboard-section > .container:has(.dark-table) > .content-card {
+        flex: 1 1 auto;
+        min-height: 0;
+        overflow: hidden;
+    }
+
+    body.app-page .dashboard-section > .container:has(.dark-table) .table-responsive {
+        max-height: calc(100% - 65px);
+        overflow: auto;
+    }
+
+    /* Remove footer from the fixed application workspace. */
+    body.app-page .footer {
+        display: none;
+    }
+
+    /* Auth pages use the same viewport model and have no large top gap. */
+    body.auth-page main {
+        height: 100vh;
+        padding-top: 70px;
+        overflow: hidden;
+    }
+
+    body.auth-page .auth-section {
+        height: calc(100vh - 70px);
+        min-height: 0;
+        padding: 12px 0;
+    }
+
+    body.auth-page .auth-card {
+        padding: 24px 30px;
+        max-height: calc(100vh - 100px);
+    }
+
+    body.auth-page .auth-icon {
+        width: 52px;
+        height: 52px;
+        margin-bottom: 10px;
+    }
+}
+
+/* =====================================================
+   FINAL USER VIEWPORT FIX
+   Desktop application pages: compact, fully visible, no
+   whole-page vertical scrolling.  The content cards/table
+   use the remaining viewport instead.
+===================================================== */
+@media (min-width: 992px) {
+    html, body {
+        height: 100%;
+        overflow: hidden;
+    }
+
+    body.app-page {
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    body.app-page main {
+        height: calc(100vh - 70px);
+        padding-top: 0 !important;
+        overflow: hidden;
+    }
+
+    body.app-page .dashboard-section {
+        height: 100%;
+        min-height: 0;
+        padding: 10px 0 8px !important;
+        overflow: hidden;
+    }
+
+    body.app-page .dashboard-section > .container {
+        height: 100%;
+        min-height: 0;
+    }
+
+    /* Dashboard */
+    body.app-page .dashboard-header {
+        margin-bottom: 10px !important;
+    }
+
+    body.app-page .dashboard-header .small-label {
+        line-height: 1;
+    }
+
+    body.app-page .dashboard-header h1 {
+        font-size: 2.05rem !important;
+        line-height: 1.05 !important;
+        margin: 3px 0 2px !important;
+    }
+
+    body.app-page .dashboard-header p {
+        font-size: .95rem;
+        line-height: 1.25;
+    }
+
+    body.app-page .dashboard-section > .container > .row.g-4:not(.mt-2) {
+        --bs-gutter-y: 10px;
+    }
+
+    body.app-page .stat-card {
+        min-height: 72px !important;
+        padding: 10px 14px !important;
+        gap: 12px;
+        border-radius: 16px;
+    }
+
+    body.app-page .stat-icon {
+        width: 42px !important;
+        height: 42px !important;
+        border-radius: 13px;
+        font-size: 1.15rem;
+        flex: 0 0 42px;
+    }
+
+    body.app-page .stat-card span {
+        font-size: .76rem;
+    }
+
+    body.app-page .stat-card h2 {
+        font-size: 1.35rem;
+        margin-top: 1px;
+    }
+
+    body.app-page .dashboard-section > .container > .row.g-4.mt-2 {
+        height: auto !important;
+        flex: 1 1 auto;
+        min-height: 0;
+        margin-top: 10px !important;
+        --bs-gutter-y: 10px;
+    }
+
+    body.app-page .dashboard-section > .container > .row.g-4.mt-2 > [class*="col-"] {
+        height: 100%;
+        min-height: 0;
+    }
+
+    body.app-page .dashboard-section > .container > .row.g-4.mt-2 .content-card {
+        height: 100%;
+        min-height: 0;
+        padding: 18px !important;
+        overflow: hidden;
+    }
+
+    body.app-page .card-heading {
+        margin-bottom: 10px;
+    }
+
+    body.app-page .card-heading h4 {
+        font-size: 1.35rem;
+    }
+
+    body.app-page .card-heading p {
+        margin-top: 2px;
+        font-size: .75rem;
+    }
+
+    body.app-page .dashboard-section .empty-state {
+        padding: 18px 10px !important;
+    }
+
+    body.app-page .dashboard-section .empty-state i {
+        font-size: 2.5rem;
+    }
+
+    body.app-page .dashboard-section .empty-state h4 {
+        margin: 8px 0 4px;
+        font-size: 1.15rem;
+    }
+
+    body.app-page .dashboard-section .empty-state p {
+        margin-bottom: 8px;
+        font-size: .9rem;
+    }
+
+    body.app-page .dashboard-section .status-item {
+        padding: 8px 0 !important;
+        gap: 10px;
+    }
+
+    body.app-page .dashboard-section .status-item > i {
+        font-size: 1.1rem;
+    }
+
+    /* Upload and Records: remove the large top gap. */
+    body.app-page .page-heading {
+        margin: 0 0 10px !important;
+    }
+
+    body.app-page .page-heading h1 {
+        font-size: 2.05rem !important;
+        line-height: 1.05 !important;
+        margin: 3px 0 2px !important;
+    }
+
+    body.app-page .page-heading p {
+        font-size: .92rem;
+        line-height: 1.25;
+        margin: 0 !important;
+    }
+
+    body.app-page .dashboard-section > .container:has(.upload-card) {
+        display: flex;
+        flex-direction: column;
+    }
+
+    body.app-page .dashboard-section > .container:has(.upload-card) > .row.justify-content-center {
+        flex: 1 1 auto;
+        min-height: 0;
+        margin-top: 0 !important;
+    }
+
+    body.app-page .upload-card {
+        padding: 14px 22px !important;
+        border-radius: 20px;
+    }
+
+    body.app-page .upload-icon {
+        width: 48px !important;
+        height: 48px !important;
+        margin-bottom: 6px !important;
+        border-radius: 14px;
+        font-size: 1.4rem;
+    }
+
+    body.app-page .upload-card h3 {
+        font-size: 1.55rem;
+        line-height: 1.1;
+        margin: 0 0 3px !important;
+    }
+
+    body.app-page .upload-card > p {
+        font-size: .9rem;
+        margin: 0 0 7px !important;
+    }
+
+    body.app-page .drop-zone {
+        min-height: 115px !important;
+        padding: 13px 15px !important;
+        margin-top: 8px !important;
+        border-radius: 16px;
+    }
+
+    body.app-page .drop-zone > i {
+        font-size: 1.8rem;
+    }
+
+    body.app-page .drop-zone h5 {
+        font-size: 1.05rem;
+        margin: 4px 0 1px !important;
+    }
+
+    body.app-page .drop-zone p {
+        font-size: .85rem;
+    }
+
+    body.app-page .upload-card .btn {
+        margin-top: 8px !important;
+        padding-top: 8px !important;
+        padding-bottom: 8px !important;
+    }
+
+    body.app-page .dashboard-section > .container:has(.upload-card) .row.g-3.mt-3 {
+        margin-top: 8px !important;
+        --bs-gutter-y: 8px;
+    }
+
+    body.app-page .process-card {
+        padding: 8px 10px !important;
+    }
+
+    body.app-page .process-card h5 {
+        margin: 2px 0;
+        font-size: .95rem;
+    }
+
+    body.app-page .process-card p {
+        font-size: .72rem;
+        line-height: 1.15;
+    }
+
+    /* Records card fills the remaining area; only its table scrolls. */
+    body.app-page .dashboard-section > .container:has(.dark-table) {
+        display: flex;
+        flex-direction: column;
+    }
+
+    body.app-page .dashboard-section > .container:has(.dark-table) > .content-card {
+        flex: 1 1 auto;
+        min-height: 0;
+        max-height: none !important;
+        overflow: hidden;
+        padding: 16px !important;
+    }
+
+    body.app-page .dashboard-section > .container:has(.dark-table) .table-responsive {
+        height: calc(100% - 4px);
+        max-height: none !important;
+        overflow: auto;
+    }
+}
+
+/* Keep login/register cards centered and prevent whole-page movement. */
+@media (min-width: 768px) {
+    body.auth-page main {
+        height: calc(100vh - 70px);
+        padding-top: 0 !important;
+        overflow: hidden;
+    }
+
+    body.auth-page .auth-section {
+        height: 100%;
+        min-height: 0;
+        padding: 12px 0 !important;
+        display: flex;
+        align-items: center;
+    }
+
+    body.auth-page .auth-card {
+        max-height: calc(100vh - 94px);
+        padding: 24px 30px;
+        overflow: hidden;
+    }
+
+    body.auth-page .auth-footer {
+        margin-top: 10px;
+    }
+}
+
+/* =====================================================
+   FINAL CARD SIZE REFINEMENT
+   Only reduces card dimensions; functionality/layout behavior stays unchanged.
+===================================================== */
+
+/* Dashboard: make the lower cards shorter and cleaner. */
+body.app-page .dashboard-section .row.g-4.mt-2 {
+    height: 390px;
+}
+
+body.app-page .dashboard-section .row.g-4.mt-2 .content-card {
+    height: 390px;
+    max-height: 390px;
+}
+
+body.app-page .dashboard-section .row.g-4.mt-2 .empty-state {
+    padding: 38px 20px;
+}
+
+/* System Status card: same compact height as Recent Records. */
+body.app-page .dashboard-section .row.g-4.mt-2 > .col-lg-4 .content-card {
+    height: 390px;
+    max-height: 390px;
+}
+
+/* Upload card: narrower, shorter and closer to the Login/Register card proportions. */
+body.app-page .upload-card {
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 28px 34px;
+}
+
+body.app-page .upload-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+}
+
+body.app-page .upload-card h3 {
+    margin-bottom: 6px;
+}
+
+body.app-page .upload-card > p {
+    margin-bottom: 10px;
+}
+
+body.app-page .upload-card .drop-zone {
+    padding: 26px 18px;
+    margin-top: 14px;
+}
+
+body.app-page .upload-card .drop-zone > i {
+    font-size: 2.15rem;
+}
+
+body.app-page .upload-card .btn {
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+    margin-top: 14px !important;
+}
+
+/* Registration/Login: keep the authentication card compact and balanced. */
+.auth-page .auth-card {
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px 34px;
+}
+
+.auth-page .auth-card .auth-icon {
+    width: 58px;
+    height: 58px;
+    margin-bottom: 14px;
+}
+
+@media (max-height: 760px) {
+    body.app-page .dashboard-section .row.g-4.mt-2,
+    body.app-page .dashboard-section .row.g-4.mt-2 .content-card,
+    body.app-page .dashboard-section .row.g-4.mt-2 > .col-lg-4 .content-card {
+        height: 350px;
+        max-height: 350px;
+    }
+}
+
+
+/* =====================================================
+   FINAL: EQUAL COMPACT CARDS + AUTO-CLOSING MESSAGE SUPPORT
+   Records, Recent Records and System Status use the same
+   compact card dimensions without changing functionality.
+===================================================== */
+@media (min-width: 992px) {
+    body.app-page #recentRecordsCard,
+    body.app-page #systemStatusCard,
+    body.app-page #recordsCard {
+        height: 390px;
+        max-height: 390px;
+        min-height: 390px;
+        overflow: hidden;
+    }
+
+    body.app-page #recordsCard .table-responsive {
+        max-height: 300px;
+        overflow: auto;
+    }
+
+    body.app-page #systemStatusCard .status-item {
+        padding: 10px 0;
+    }
+}
+
+@media (max-height: 760px) and (min-width: 992px) {
+    body.app-page #recentRecordsCard,
+    body.app-page #systemStatusCard,
+    body.app-page #recordsCard {
+        height: 350px;
+        max-height: 350px;
+        min-height: 350px;
+    }
+
+    body.app-page #recordsCard .table-responsive {
+        max-height: 260px;
+    }
+}
+
+
+/* =====================================================
+   FINAL REGISTER VIEWPORT FIX
+   Keep the complete registration card visible, including
+   the "Already have an account? Login" footer.
+===================================================== */
+@media (min-width: 768px) {
+    body.auth-page .auth-section {
+        padding: 8px 0 !important;
+        align-items: center;
+    }
+
+    body.auth-page .auth-card {
+        max-height: none !important;
+        overflow: visible !important;
+        padding: 18px 30px !important;
+    }
+
+    body.auth-page .auth-card .auth-icon {
+        width: 48px;
+        height: 48px;
+        margin-bottom: 8px;
+        font-size: 1.45rem;
+    }
+
+    body.auth-page .auth-card h2 {
+        margin-bottom: 2px;
+        font-size: 2rem;
+    }
+
+    body.auth-page .auth-card > p {
+        margin-bottom: 0 !important;
+    }
+
+    body.auth-page .auth-card form {
+        margin-top: 12px !important;
+    }
+
+    body.auth-page .auth-card form .mb-3 {
+        margin-bottom: 9px !important;
+    }
+
+    body.auth-page .auth-card form .mb-4 {
+        margin-bottom: 9px !important;
+    }
+
+    body.auth-page .auth-card .form-control {
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    body.auth-page .auth-card form > button {
+        padding-top: 9px !important;
+        padding-bottom: 9px !important;
+    }
+
+    body.auth-page .auth-footer {
+        margin-top: 9px !important;
+        padding-bottom: 2px;
+    }
+}

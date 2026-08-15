@@ -1,0 +1,165 @@
+{% extends "base.html" %}
+
+{% block title %}
+Records | CloudDedup
+{% endblock %}
+
+{% block content %}
+
+<section class="dashboard-section">
+
+    <div class="container">
+
+        <div class="page-heading">
+
+            <span class="small-label">
+                VERIFIED DATA
+            </span>
+
+            <h1>
+                Unique Records
+            </h1>
+
+            <p>
+                Only verified and unique records are stored here.
+            </p>
+
+        </div>
+
+
+        <div class="content-card records-page-card" id="recordsCard">
+
+            {% if records %}
+
+            <div class="table-responsive">
+
+                <table class="table dark-table align-middle">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>ID</th>
+
+                            <th>Data</th>
+
+                            <th>Source</th>
+
+                            <th>Hash</th>
+
+                            <th>Created</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        {% for item in records %}
+
+                        <tr>
+
+                            <td>
+                                #{{ item.record.id }}
+                            </td>
+
+                            <td>
+
+                                <div class="record-preview">
+
+                                    {% for key, value in item.data.items() %}
+
+                                        <span>
+                                            <strong>{{ key }}:</strong>
+                                            {{ value }}
+                                        </span>
+
+                                    {% endfor %}
+
+                                </div>
+
+                            </td>
+
+                            <td>
+                                {{ item.record.source_file }}
+                            </td>
+
+                            <td>
+
+                                <span class="hash-text">
+
+                                    {{ item.record.record_hash[:12] }}...
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                {{ item.record.created_at.strftime('%d %b %Y') }}
+
+                            </td>
+
+                            <td>
+
+                                <form
+                                    method="POST"
+                                    action="{{ url_for('delete_record', record_id=item.record.id) }}"
+                                    onsubmit="return confirmDelete();">
+
+                                    <button
+                                        class="btn btn-sm btn-outline-danger">
+
+                                        <i class="bi bi-trash"></i>
+
+                                    </button>
+
+                                </form>
+
+                            </td>
+
+                        </tr>
+
+                        {% endfor %}
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            {% else %}
+
+            <div class="empty-state">
+
+                <i class="bi bi-database-x"></i>
+
+                <h4>
+                    No records available
+                </h4>
+
+                <p>
+                    Upload your first CSV file to create unique records.
+                </p>
+
+                <a
+                    href="{{ url_for('upload') }}"
+                    class="btn btn-primary">
+
+                    Upload CSV
+
+                </a>
+
+            </div>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
